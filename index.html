@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Innovación y Tendencias Educativas</title>
+<style>
+:root{--bg:#0F172A;--p:#2563EB;--s:#38BDF8;--w:#fff;--g:#F8FAFC}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:var(--bg);color:#fff;overflow-x:hidden}
+canvas#bg{position:fixed;inset:0;z-index:-1}
+nav{position:sticky;top:0;background:rgba(15,23,42,.7);backdrop-filter:blur(12px);display:flex;gap:12px;flex-wrap:wrap;padding:12px;justify-content:center;z-index:99}
+nav a{color:#fff;text-decoration:none}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:2rem}
+.hero h1{font-size:clamp(2.5rem,7vw,5rem)}
+.btn{padding:12px 20px;border:none;border-radius:30px;background:linear-gradient(45deg,var(--p),var(--s));color:#fff;cursor:pointer}
+section{padding:80px 8%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:rgba(255,255,255,.08);backdrop-filter:blur(10px);padding:20px;border-radius:20px;transition:.4s}
+.card:hover{transform:translateY(-8px) scale(1.02);box-shadow:0 0 30px rgba(56,189,248,.35)}
+.reveal{opacity:0;transform:translateY(40px);transition:1s}
+.reveal.show{opacity:1;transform:none}
+table{width:100%;border-collapse:collapse}
+td,th{border:1px solid rgba(255,255,255,.2);padding:10px}
+.progress{height:14px;background:#1e293b;border-radius:30px;overflow:hidden}
+.bar{height:100%;width:0;background:linear-gradient(90deg,var(--p),var(--s))}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.gallery img{width:100%;border-radius:15px;cursor:pointer;transition:.4s}
+.gallery img:hover{transform:scale(1.05)}
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.8);display:none;place-items:center}
+.lightbox img{max-width:80%;max-height:80%}
+#escape{max-width:700px;margin:auto}
+input{padding:10px;border-radius:10px;border:none;width:100%}
+footer{text-align:center;padding:30px}
+svg.donut{width:140px;height:140px;transform:rotate(-90deg)}
+.circle{fill:none;stroke:#334155;stroke-width:12}
+.value{fill:none;stroke:#38BDF8;stroke-width:12;stroke-dasharray:339;stroke-dashoffset:339;transition:2s}
+@media(max-width:700px){nav{font-size:.85rem}}
+</style>
+</head>
+<body>
+<canvas id="bg"></canvas>
+
+<nav>
+<a href="#intro">Introducción</a><a href="#ia">IA</a><a href="#ra">RA</a><a href="#rv">RV</a>
+<a href="#gami">Gamificación</a><a href="#tend">Tendencias</a><a href="#comp">Comparativas</a>
+<a href="#gal">Galería</a><a href="#rec">Recursos</a><a href="#escape">Escape Room</a><a href="#dash">Dashboard</a>
+</nav>
+
+<header class="hero">
+<div>
+<h1>🚀 Innovación y Tendencias Educativas</h1>
+<p>Explora la educación del futuro mediante IA, RA, RV, gamificación y tecnologías emergentes.</p>
+<a href="#intro"><button class="btn">Comenzar Experiencia</button></a>
+</div>
+</header>
+
+<section id="intro" class="reveal">
+<h2>Introducción</h2>
+<div class="grid">
+<div class="card">Innovación educativa: mejora continua de procesos de enseñanza.</div>
+<div class="card">Transformación digital: integración tecnológica estratégica.</div>
+<div class="card">Tecnologías emergentes: IA, RA, RV y analítica.</div>
+<div class="card">Educación del futuro: aprendizaje personalizado.</div>
+</div>
+</section>
+
+<section id="ia" class="reveal"><h2>🤖 Inteligencia Artificial</h2>
+<div class="grid">
+<div class="card">Tutoría inteligente y personalización.</div>
+<div class="card">Beneficios: eficiencia y adaptación.</div>
+<div class="card">Riesgos: sesgos y privacidad.</div>
+<div class="card">Casos: asistentes virtuales y analítica.</div>
+</div></section>
+
+<section id="ra" class="reveal"><h2>📱 Realidad Aumentada</h2>
+<div class="card">Superpone información digital al entorno real. Ideal para laboratorios, anatomía y visualización 3D.</div>
+</section>
+
+<section id="rv" class="reveal"><h2>🥽 Realidad Virtual</h2>
+<div class="card">Experiencias inmersivas que permiten simulaciones seguras y aprendizaje experiencial.</div>
+</section>
+
+<section id="gami" class="reveal">
+<h2>🎮 Gamificación</h2>
+<div class="grid">
+<div class="card">Insignias</div>
+<div class="card">Puntos</div>
+<div class="card">Ranking</div>
+<div class="card">Retos</div>
+</div>
+<div class="progress"><div class="bar" data-width="90"></div></div>
+</section>
+
+<section id="tend" class="reveal">
+<h2>🌐 Tendencias Emergentes</h2>
+<div class="grid">
+<div class="card">IA Generativa</div><div class="card">Metaverso Educativo</div>
+<div class="card">Learning Analytics</div><div class="card">Microlearning</div>
+<div class="card">Blockchain</div><div class="card">Educación Adaptativa</div>
+<div class="card">Aprendizaje Híbrido</div><div class="card">Computación Espacial</div>
+</div>
+</section>
+
+<section id="comp" class="reveal">
+<h2>📊 Comparativas</h2>
+<table>
+<tr><th>Tecnología</th><th>Ventaja</th><th>Limitación</th></tr>
+<tr><td>IA</td><td>Personalización</td><td>Privacidad</td></tr>
+<tr><td>RA</td><td>Contextualización</td><td>Dispositivos</td></tr>
+<tr><td>RV</td><td>Inmersión</td><td>Costo</td></tr>
+<tr><td>Gamificación</td><td>Motivación</td><td>Diseño adecuado</td></tr>
+</table>
+</section>
+
+<section id="gal" class="reveal">
+<h2>🖼️ Galería Tecnológica</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800" alt="IA">
+<img src="https://images.unsplash.com/photo-1626379953822-baec19c3accd?w=800" alt="RA">
+<img src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?w=800" alt="RV">
+</div>
+</section>
+
+<div class="lightbox" id="lb"><img id="lbimg"></div>
+
+<section id="rec" class="reveal">
+<h2>🎧 Recursos Multimedia</h2>
+<audio controls style="width:100%"><source src=""></audio>
+<iframe width="100%" height="400" src="https://www.youtube.com/embed/5MgBikgcWnY" title="video"></iframe>
+</section>
+
+<section id="escape" class="reveal">
+<h2>🔐 Escape Room</h2>
+<p>Nivel 1: ¿Qué significa IA?</p>
+<input id="ans" placeholder="Respuesta">
+<button class="btn" onclick="check()">Responder</button>
+<p id="msg"></p>
+</section>
+
+<section id="dash" class="reveal">
+<h2>📈 Dashboard</h2>
+<div class="grid">
+<div class="card"><svg class="donut" viewBox="0 0 120 120"><circle class="circle" cx="60" cy="60" r="54"/><circle class="value" id="d1" cx="60" cy="60" r="54"/></svg><p>95% Innovación</p></div>
+<div class="card"><svg class="donut" viewBox="0 0 120 120"><circle class="circle" cx="60" cy="60" r="54"/><circle class="value" id="d2" cx="60" cy="60" r="54"/></svg><p>88% IA</p></div>
+</div>
+</section>
+
+<footer>
+<h2>Conclusiones</h2>
+<p>La innovación educativa integra tecnologías emergentes para crear experiencias más inclusivas, personalizadas y significativas.</p>
+</footer>
+
+<script>
+const c=document.getElementById('bg'),x=c.getContext('2d');let p=[];
+function rs(){c.width=innerWidth;c.height=innerHeight}rs();onresize=rs;
+for(let i=0;i<90;i++)p.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,vx:(Math.random()-.5),vy:(Math.random()-.5)});
+(function a(){x.clearRect(0,0,c.width,c.height);
+p.forEach((e,i)=>{e.x+=e.vx;e.y+=e.vy;if(e.x<0||e.x>c.width)e.vx*=-1;if(e.y<0||e.y>c.height)e.vy*=-1;
+x.fillStyle="#38BDF8";x.fillRect(e.x,e.y,2,2);
+for(let j=i+1;j<p.length;j++){let d=Math.hypot(e.x-p[j].x,e.y-p[j].y);if(d<120){x.strokeStyle="rgba(56,189,248,.1)";x.beginPath();x.moveTo(e.x,e.y);x.lineTo(p[j].x,p[j].y);x.stroke();}}});
+requestAnimationFrame(a)})();
+
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.15})
+.observe(document.querySelector('.reveal'));
+document.querySelectorAll('.reveal').forEach(el=>new IntersectionObserver(e=>e.forEach(i=>i.isIntersecting&&i.target.classList.add('show')),{threshold:.15}).observe(el));
+
+document.querySelectorAll('.bar').forEach(b=>setTimeout(()=>b.style.width=b.dataset.width+'%',500));
+
+document.querySelectorAll('.gallery img').forEach(i=>i.onclick=()=>{lb.style.display='grid';lbimg.src=i.src});
+lb.onclick=()=>lb.style.display='none';
+
+function check(){
+let v=document.getElementById('ans').value.toLowerCase();
+msg.innerHTML=v.includes('inteligencia artificial')?'🎉 Correcto':'❌ Intenta nuevamente';
+}
+
+function donut(id,p){
+let c=document.getElementById(id);
+c.style.strokeDashoffset=339-(339*p/100);
+}
+setTimeout(()=>{donut('d1',95);donut('d2',88)},800);
+</script>
+</body>
+</html>
